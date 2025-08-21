@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.nav-link.active {
+  @apply text-secondary font-semibold border-b-2 border-secondary;
+}
+
+/* Basic scroll behavior for smooth transitions */
+html {
+  scroll-behavior: smooth;
+}

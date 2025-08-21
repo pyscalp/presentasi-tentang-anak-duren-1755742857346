@@ -1,0 +1,6 @@
+// public/images/gallery-5.svg
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#A0A0A0"/>
+<path d="M50 50 H350 V250 H50 Z" fill="#795548"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#FFFFFF">Durian Image 5</text>
+</svg>
